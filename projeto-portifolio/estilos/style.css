@@ -17,12 +17,23 @@
         }
 
 :root {
-    --fundo-principal: #eeeeee;
+    --fundo-principal: #fff;
     --texto: #000;
     --texto-inverso: #fff;
     --destaque: #7b65d3;
     --destaque-inverso: #bfafff;
-    --fundo-card: #fff;
+    --fundo-card: #d6d6d6;
+    --fundo-pagina: #fff;
+}
+
+.escuro {
+    --fundo-principal: #3a3a3a;
+    --texto: #ffffff;
+    --texto-inverso: #000000;
+    --destaque: #ff2600;
+    --destaque-inverso: #ff6d62e5;
+    --fundo-card: #474747;
+    --fundo-pagina: #2c2c2c;
 }
 
 * {
@@ -30,17 +41,20 @@
     padding: 0px;
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
     box-sizing: border-box;
+    transition: all 0.4s;
 }
 
 body {
     width: 100dvw;
     height: 100dvh;
-    background-color: lightgrey;
+    background-color: var(--fundo-pagina);
     color: var(--texto);
     line-height: 1.5em;
 }
 
 header {
+    position: fixed;
+    z-index: 10;
     display: flex;
     flex-direction: row nowrap;
     justify-content: flex-end;
@@ -48,6 +62,8 @@ header {
     background-color: var(--destaque);
     padding: 10px;
     box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    top: 0px;
 }
 
 nav.menu ul {
@@ -57,14 +73,15 @@ nav.menu ul {
 }
 
 nav.menu a {
-    color: white;
+    color: var(--fundo-pagina);
     text-decoration: none;
     font-weight: 600;
     padding: 10px 12px;
     border-radius: 5px;
+    cursor: pointer;
 }
 nav.menu a:hover {
-    transition: background-color 0.3s, color 0.3s;
+    
     background-color: var(--destaque-inverso);
     color: var(--destaque);
 }
@@ -76,19 +93,20 @@ main {
 }
 
 section.ficha {
-    background-color: white;
+    margin-top: 45px;
+    background-color: var(--fundo-card);
     padding: 20px;
     border-radius: 10px;
     grid-column: 2;
     margin-bottom: 20px;
-    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.5);
 }
 
 section.ficha img.foto {
     width: 200px;
     height: 200px;
     border-radius: 50%;
-    border: 5px solid white;
+    border: 5px solid var(--fundo-principal);
     outline: 5px solid var(--destaque);
     display: block;
     margin: auto;
@@ -128,7 +146,7 @@ article {
     padding: 20px;
     margin-bottom: 20px;
     border-radius: 10px;
-    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.5);
 
     & h2 {
         margin-bottom: 10px;
@@ -147,6 +165,10 @@ main svg {
     height: 300px;
     background-color: black;
     border-radius: 10px;
+}
+
+.skills {
+    scroll-margin-top: 58px;
 }
 
 .skill-container {
@@ -190,15 +212,20 @@ main svg {
     gap: 10px;
 }
 
+.formacao {
+    scroll-margin-top: 58px;
+}
+
 .formacao-container .curso {
     background-color: var(--fundo-principal);
     padding: 10px;
     border-radius: 10px;
     border-left: 3px solid var(--destaque-inverso);
-    transition: border-color 0.3s, border-left-width 0.3s;
+    
 }
 
 .formacao-container .curso:hover {
+    box-shadow: 0px 0px 1px 1px var(--destaque);
     border-left-width: 10px;
     border-color: var(--destaque);
     cursor: pointer;
@@ -210,6 +237,10 @@ main svg {
 
 .formacao-container .instituicao {
     color: var(--destaque);
+}
+
+.projetos {
+    scroll-margin-top: 58px;
 }
 
 .projeto-container {
@@ -230,10 +261,11 @@ main svg {
     padding: 10px;
     border-radius: 10px;
     border-left: 3px solid var(--destaque-inverso);
-    transition: border-color 0.3s, border-left-width 0.3s;
+    
 }
 
 .projeto-container .projeto:hover {
+    box-shadow: 0px 0px 1px 1px var(--destaque);
     border-left-width: 10px;
     border-color: var(--destaque);
     cursor: pointer;
@@ -255,7 +287,7 @@ summary {
     background-color: var(--destaque-inverso);
     width: 122px;
     border-radius: 20px;
-    transition: 0.3s;
+    
 }
 
 summary:hover {
@@ -295,4 +327,12 @@ footer {
         max-width: 30%;
         max-height: 200px;
     }
+}
+
+.video {
+    display: none;
+}
+
+#tema-btn {
+    cursor: pointer;
 }

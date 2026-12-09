@@ -12,11 +12,11 @@
     <header>
         <nav class="menu" id="appears">
             <ul>
-                <li><a href=""><i class="fa-solid fa-house"></i></a></li>
-                <li><a href=""><i class="fa-solid fa-brain"></i></a></li>
-                <li><a href=""><i class="fa-solid fa-graduation-cap"></i></a></li>
-                <li><a href=""><i class="fa-solid fa-list-check"></i></a></li>
-                <li><a href=""><i class="fa-solid fa-moon"></i></a></li>
+                <li><a onclick="inicio()" class="inicio"><i class="fa-solid fa-house"></i></a></li>
+                <li><a onclick="skills()"><i class="fa-solid fa-brain"></i></a></li>
+                <li><a onclick="formacao()"><i class="fa-solid fa-graduation-cap"></i></a></li>
+                <li><a onclick="projetos()"><i class="fa-solid fa-list-check"></i></a></li>
+                <li><a onclick="tema()" id="tema-btn"><i class="fa-solid fa-moon"></i></a></li>
             </ul>
         </nav>
     </header>
@@ -64,11 +64,11 @@
                                 <i class="fa-solid fa-code"></i>CSS3
                             </span>
                             <span class="porcent">
-                                70%
+                                85%
                             </span>
                         </div>
                         <div class="barra">
-                            <div class="progresso" style="width: 70%;">
+                            <div class="progresso" style="width: 85%;">
                             </div>
                         </div>
                     </div>
@@ -79,11 +79,11 @@
                                 <i class="fa-solid fa-code"></i>Javascript
                             </span>
                             <span class="porcent">
-                                0%
+                                50%
                             </span>
                         </div>
                         <div class="barra">
-                            <div class="progresso" style="width: 0%;">
+                            <div class="progresso" style="width: 50%;">
                             </div>
                         </div>
                     </div>
@@ -118,20 +118,6 @@
                         </div>
                     </div>
 
-                    <div class="item">
-                        <div class="info">
-                            <span class="nome">
-                                <i class="fa-solid fa-person-rays"></i>Foco
-                            </span>
-                            <span class="porcent">
-                                95%
-                            </span>
-                        </div>
-                        <div class="barra">
-                            <div class="progresso" style="width: 95%;">
-                            </div>
-                        </div>
-                    </div>
                 </div>
 
             </article> <!--fim article.skills-->
@@ -170,6 +156,11 @@
                         <p class="titulacao">Curso de desenvolvimento Web em HTML e CSS3 modulo 5</p>
                     </div>
 
+                    <div class="curso">
+                        <p class="periodo">2026 - 2026</p>
+                        <h3 class="instituicao">Curso em video</h3>
+                        <p class="titulacao">Curso de JavaScript</p>
+                    </div>
                 </div>
 
             </article> <!--fim article.formacao-->
@@ -228,5 +219,8 @@
     <footer>
         Portifólio desenvolvido por <a href="#">Kaua Morais</a> em 2026
     </footer>
+
+    <script src="script.js"></script>
+
 </body>
 </html>
