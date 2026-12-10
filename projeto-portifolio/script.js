@@ -1,8 +1,8 @@
     //Variaveis usadas
-var testador = 1
-var skill = document.querySelector('.skills')
-var forma = document.querySelector('.formacao')
-var proj = document.querySelector('.projetos')
+let testador = 1
+const skill = document.querySelector('.skills')
+const forma = document.querySelector('.formacao')
+const proj = document.querySelector('.projetos')
 
     //Funções para rolagem
 function inicio() {
@@ -31,7 +31,7 @@ function projetos() {
 }
 
     //Função para mudança das cores
-function tema() {
+const tema = () => {
     if (testador == 1){
         document.body.classList.add('escuro')
         testador = 0

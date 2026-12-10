@@ -3,7 +3,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Parkinsans:wght@300..800&display=swap');
 
-#appears {
+.appears {
             animation: appears 1.4s cubic-bezier(0.50, 0, 0.40, 1) forwards;
         }
 

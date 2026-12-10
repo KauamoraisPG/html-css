@@ -3,7 +3,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Parkinsans:wght@300..800&display=swap');
 
-#appears {
+.appears {
             animation: appears 1.4s cubic-bezier(0.50, 0, 0.40, 1) forwards;
         }
 
@@ -148,6 +148,7 @@ main {
 }
 
 .foto {
+    position: relative;
     display: flex;
     flex-flow: column nowrap;
     justify-content: flex-end;
@@ -155,25 +156,34 @@ main {
     margin: 5px;
     width: 180px;
     height: 180px;
-    background-color: rebeccapurple;
+    background-color: transparent;
     border-radius: 10px;
-    overflow: hidden;
     box-shadow: 0px 0px 3px rgba(0, 0, 0, 0.45);
     transition: 0.3s;
+    overflow: hidden;
+}
 
-    & p {
+.foto p {
+    position: absolute;
     width: 100%;
-    background-color: rgba(255, 255, 255, 0.3);
+    background-color: rgba(255, 255, 255, 0.733);
     padding: 2px 6px;
     font-size: 13px;
     font-weight: 600;
     line-height: 1.1;
-    }
+    z-index: 2;
 }
 
 .foto:hover {
-    scale: 1.2;
+    scale: 1.1;
     box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.65);
+    cursor: pointer;
+}
+
+.foto img {
+    width: 107%;
+    object-fit: cover;
+    z-index: 1;
 }
 
 footer {
@@ -220,76 +230,6 @@ footer {
     }
 }
 
-#ft1 {
-    background: url(../imagens/espelho-retangular.png) center no-repeat;
-    background-size: cover;
-}
-
-#ft2 {
-    background: url(../imagens/espelho-redondo.png) center no-repeat;
-    background-size: cover;
-}
-
-#ft3 {
-    background: url(../imagens/espelho-oval.png) center no-repeat;
-    background-size: cover;
-}
-
-#ft4 {
-    background: url(../imagens/espelho-organico.png) center no-repeat;
-    background-size: cover;
-}
-
-#ft5 {
-    background: url(../imagens/espelho-janela.png) center no-repeat;
-    background-size: cover;
-}
-
-#ft6 {
-    background: url(../imagens/espelho-personalizado2.png) center no-repeat;
-    background-size: cover;
-}
-
-#ft7 {
-    background: url(../imagens/espelho-meia-lua-flutuante.png) center no-repeat;
-    background-size: cover;
-}
-
-#ft8 {
-    background: url(../imagens/espelho-redondo-flutuante.png) center no-repeat;
-    background-size: cover;
-}
-
-#ft9 {
-    background: url(../imagens/espelho-retangular-flutuante.png) center no-repeat;
-    background-size: cover;
-}
-
-#ft10 {
-    background: url(../imagens/espelho-organico-flutuante.png) center no-repeat;
-    background-size: cover;
-}
-
-#ft11 {
-    background: url(../imagens/espelho-oval-flutuante.png) center no-repeat;
-    background-size: cover;
-}
-
-#ft12 {
-    background: url(../imagens/espelho-janela-flutuante.png) center no-repeat;
-    background-size: cover;
-}
-
-#ft13 {
-    background: url(../imagens/espelho-borda-borracha.png) center no-repeat;
-    background-size: cover;
-}
-
-#ft14 {
-    background: url(../imagens/espelho-borda-couro.png) center no-repeat;
-    background-size: cover;
-}
-
 .botao-wpp {
     z-index: 100;
     box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
@@ -322,4 +262,46 @@ footer {
     transition: all 0.3s;
     transform: scale(1.8);
     color: white;
+}
+
+#foto-zoom {
+    width: 100vw;
+    height: 100vh;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    z-index: 2;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+#foto-zoom img {
+    height: 80%;
+    border-radius: 10px;
+    box-shadow: 1px 1px 7px rgba(0, 0, 0, 0.5);
+}
+
+#btn-fechar {
+    box-shadow: 1px 1px 7px rgba(0, 0, 0, 0.5);
+    transform: scale(1.1);
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: var(--cor2);
+    color: black;
+    position: fixed;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    top: 10px;
+    right: 10px;
+    z-index: 3;
+    transition: all 0.3s ease;
+}
+
+#btn-fechar:hover {
+    transform: scale(1.3);
+    color: white;
+    background-color: var(--cor4);
+    cursor: pointer;
 }
