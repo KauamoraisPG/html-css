@@ -15,6 +15,10 @@
     .img-sn {
         margin-top: 0px;
     }
+
+    #foto-zoom img {
+        width: 80%;
+    }
 }
 
 @media screen and (max-width: 455px) {
@@ -30,6 +34,10 @@
     .img-sn {
         height: 250px;
         margin-top: 0px;
+    }
+
+    #foto-zoom img {
+        width: 80%;
     }
 }
 
@@ -52,6 +60,10 @@
         height: 350px;
         width: 75vw;
     }
+
+    #foto-zoom img {
+        width: 80%;
+    }
 }
 
 @media screen and (min-width: 662px) and (max-width: 790px) {
@@ -72,6 +84,10 @@
 
     .sobre-nos {
         padding-bottom: 20px;
+    }
+
+    #foto-zoom img {
+        width: 80%;
     }
 }
 
@@ -100,6 +116,11 @@
 
     .sobre-nos {
         padding-bottom: 20px;
+    }
+
+    #foto-zoom img {
+        height: 70%;
+        width: auto;
     }
 }
 
@@ -130,6 +151,11 @@
         height: 400px;
         margin: 0px 40px 0px 10px;
     }
+
+    #foto-zoom img {
+        height: 80%;
+        width: auto;
+    }
 }
 
 @media screen and (min-width: 1152px) and (max-width: 1192px) {
@@ -158,6 +184,11 @@
     .img-sn {
         height: 400px;
         margin: 0px 40px 0px 10px;
+    }
+
+    #foto-zoom img {
+        height: 80%;
+        width: auto;
     }
 }
 
@@ -190,6 +221,11 @@
         height: 400px;
         margin: 0px 40px 0px 10px;
     }
+
+    #foto-zoom img {
+        height: 80%;
+        width: auto;
+    }
 }
 
 @media screen and (min-width: 1311px) and (max-width: 1500px) {
@@ -221,6 +257,11 @@
         height: 400px;
         margin: 0px 40px 0px 10px;
     }
+
+    #foto-zoom img {
+        height: 80%;
+        width: auto;
+    }
 }
 
 @media screen and (min-width: 1400px) {
@@ -251,5 +292,10 @@
     .img-sn {
         height: 400px;
         margin: 0px 40px 0px 10px;
+    }
+
+    #foto-zoom img {
+        height: 80%;
+        width: auto;
     }
 }
