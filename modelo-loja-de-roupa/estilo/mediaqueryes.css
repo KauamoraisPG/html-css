@@ -1,0 +1,80 @@
+@charset "UTF-8";
+
+@media screen and (min-width: 670px) {
+    .menu {
+        display: block;
+    }
+
+    .container-card-combo {
+    justify-content: flex-start;
+}
+
+.whatsapp-local {
+    width: 400px;
+}
+}
+
+@media screen and (min-width: 770px) {
+    .menu {
+        opacity: 1;
+}
+
+.container-tabela {
+    justify-content: flex-start;
+}
+
+.link-local {
+        width: 25%;
+}
+}   
+
+@media screen and (min-width: 820px) {
+
+.card-local {
+    margin: auto;
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 20px;
+    max-width: 1000px;
+    height: 500px;
+    background-color: var(--cor-card);
+    border: 1px solid var(--cor-borda);
+    border-radius: 15px;
+    padding: 35px;
+    justify-content: space-between;
+}
+
+.container-detalhes {
+    height: 100%;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: space-evenly;
+}
+
+.detalhe-local {
+    width: 400px;
+}
+
+.container-botao-local {
+    width: 100%;
+    display: flex;
+    flex-flow: row wrap;
+    gap: 10px;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 0px 0px 0px;
+}
+
+.mapa-local {
+    width: 50%;
+    height: auto;
+}
+
+.whatsapp-local {
+    width: 270px;
+}
+
+.link-local {
+    width: fit-content;
+}
+}   
