@@ -1,5 +1,17 @@
 @charset "UTF-8";
 
+@media screen and (min-width: 540px) {
+    .botao-banner .whatsapp {
+    margin: auto;
+    width: 245px;
+}
+
+.botao-banner .preco{
+    margin: auto;
+    width: 245px;
+}
+}
+
 @media screen and (min-width: 670px) {
     .menu {
         display: block;
@@ -29,6 +41,14 @@
 }   
 
 @media screen and (min-width: 820px) {
+
+.container-banner-info {
+    margin-left: 100px;
+}
+
+.banner {
+    padding: 80px 20px;
+}
 
 .card-local {
     margin: auto;
